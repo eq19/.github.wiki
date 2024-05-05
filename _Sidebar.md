@@ -7,7 +7,7 @@
 0. [[The Pairwise Disjoint|11|]]
 0. [[The Prime Recycling ζ(s)|13|]]
 0. [[Implementation in Physics|17|]]
-0. [[Multiplication Zones (18-30)|30|]]
+0. [[Multiplication Zones (18-30)|18|]]
 0. [[Symmetrical Breaking (spin 1)|19|]]
 0. [[The Angular Momentum (spin 2)|20|]]
 0. [[Entrypoint of Momentum (spin 3)|21|]]
